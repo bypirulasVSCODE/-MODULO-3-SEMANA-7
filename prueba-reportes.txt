@@ -1,0 +1,30 @@
+Prueba de la ruta POST y GET /reportes
+
+Se realizó una petición POST a:
+
+http://localhost:3000/reportes
+
+Con el siguiente JSON:
+
+{
+  "tipo": "Infraestructura",
+  "descripcion": "Daño en alumbrado público"
+}
+
+Luego se realizó una petición GET a:
+
+http://localhost:3000/reportes
+
+Respuesta obtenida:
+
+[
+  {
+    "id": 1,
+    "tipo": "Infraestructura",
+    "descripcion": "Daño en alumbrado público"
+  }
+]
+
+Explicación:
+
+La ruta POST registra un nuevo reporte en el servidor y la ruta GET permite consultar todos los reportes almacenados. De esta manera es posible guardar y visualizar la información registrada por los ciudadanos.
